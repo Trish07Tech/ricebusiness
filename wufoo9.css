@@ -624,5 +624,19 @@ a.powertiny b, a.powertiny em{
 		color:#1a1a1a !important;
 	}
 }
+
 .wufoo .info div a{color:#005596 !important}
-@media screen and (max-width: 1024px) {#container{width:auto}li.rightHalf{float:none!important}}
+@media screen and (max-width: 1024px) {#container{width:auto}li.rightHalf{float:none!important}}@media screen and (max-width: 767px) {.leftLabel #lola, .rightLabel #lola {
+    width: 95% !important;
+    right: 0;
+}li.total{position:relative;}#lola {position:relative; }
+    .wufoo #lola {
+        float: none !important;
+        position: relative !important;
+        top: auto !important;
+        right: auto !important;
+        left: auto !important;
+        bottom: auto !important;
+        clear: both !important;margin-bottom:20px !important;
+    }
+}
